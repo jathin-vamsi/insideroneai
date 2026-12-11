@@ -1,0 +1,4 @@
+pattern,name,count,jd_count,examples,all_jd_ids
+P1,Not in the controlled vocabulary,16,16,JD001:Teamwork; JD003:Leadership; JD008:Time Management; JD011:Leadership; JD013:Problem Solving; JD015:Leadership,"JD001, JD003, JD008, JD011, JD013, JD015, JD019, JD023, JD025, JD026, JD027, JD030, JD031, JD039, JD040, JD046"
+P2,In vocabulary but never named,12,12,JD004:SAP; JD005:Machine Learning; JD007:Kubernetes; JD012:Kubernetes; JD018:Blockchain; JD025:Kubernetes,"JD004, JD005, JD007, JD012, JD018, JD025, JD030, JD035, JD040, JD041, JD044, JD047"
+P3,Required skill omitted,25,20,JD002:React; JD003:Git; JD008:Machine Learning; JD009:Microsoft Excel; JD010:Interviewing; JD010:HR Operations,"JD002, JD003, JD008, JD009, JD010, JD013, JD014, JD015, JD016, JD019, JD022, JD027, JD028, JD029, JD041, JD043, JD044, JD045, JD046, JD049"

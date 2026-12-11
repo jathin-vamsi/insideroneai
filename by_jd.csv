@@ -1,0 +1,51 @@
+jd_id,title,tags_right,tags_wrong,skills_missing_required,skills_missing_nice
+JD001,Data Analyst Intern,Statistics; Microsoft Excel; Python,Teamwork,,Data Cleaning
+JD002,Frontend Developer Intern,TypeScript; JavaScript; CSS,,React,HTML
+JD003,Backend Developer Intern,REST APIs; PostgreSQL; Node; Docker,Leadership,Git,Python
+JD004,Content Writer Intern,SEO; WordPress; Research; Content Writing,SAP,,
+JD005,Marketing Intern,Email Marketing; Google Analytics; Canva; Copywriting; Social Media Marketing,Machine Learning,,
+JD006,UI/UX Design Intern,Design Systems; User Research; Wireframing; Figma,,,Prototyping
+JD007,Finance Intern,Financial Modeling; Accounting; Microsoft Excel; GST,Kubernetes,,Tally
+JD008,Machine Learning Intern,Python; Statistics; SQL; PyTorch,Time Management,Machine Learning,Pandas
+JD009,Customer Support Intern,Zendesk; Customer Support; Written English,,Microsoft Excel,
+JD010,HR Intern,Recruiting,,Interviewing; HR Operations,Microsoft Excel
+JD011,Data Analyst Intern,SQL; Power BI; Data Cleaning; Python; Tableau; Microsoft Excel,Leadership,,
+JD012,Frontend Developer Intern,TypeScript; CSS; Git,Kubernetes,,HTML
+JD013,Backend Developer Intern,Python; Node,Problem Solving,PostgreSQL,Docker
+JD014,Content Writer Intern,Research; SEO,,Content Writing,WordPress
+JD015,Marketing Intern,Email Marketing; Copywriting; Google Analytics,Leadership,Canva,Social Media Marketing
+JD016,UI/UX Design Intern,Prototyping; Design Systems,,Figma,Wireframing
+JD017,Finance Intern,Tally; Accounting; Financial Modeling,,,GST
+JD018,Machine Learning Intern,Pandas; SQL; Machine Learning; PyTorch,Blockchain,,Statistics
+JD019,Customer Support Intern,Microsoft Excel; Customer Support,Teamwork,Written English,Zendesk
+JD020,HR Intern,Recruiting; Interviewing; Excel,,,HR Operations
+JD021,Data Analyst Intern,Tableau; Data Cleaning; SQL; Statistics,,,Python
+JD022,Frontend Developer Intern,Git; React; CSS; TypeScript; JS,,HTML,
+JD023,Backend Developer Intern,Node; Docker; API; Python; PostgreSQL,Communication,,
+JD024,Content Writer Intern,WordPress; Copy Editing; SEO,,,Research
+JD025,Marketing Intern,Email Marketing; Google Analytics; Canva,Leadership; Kubernetes,,Social Media Marketing
+JD026,UI/UX Design Intern,Design Systems; Wireframing; Figma,Leadership,,Prototyping
+JD027,Finance Intern,Tally; Financial Modeling,Problem Solving,GST; Accounting,Microsoft Excel
+JD028,Machine Learning Intern,Pandas; Python; PyTorch,,Machine Learning,
+JD029,Customer Support Intern,Microsoft Excel; Written English; Customer Support,,Zendesk,
+JD030,HR Intern,Excel; Recruiting; HR Operations,Blockchain; Leadership,,Interviewing
+JD031,Data Analyst Intern,Data Cleaning; Python; Excel; Statistics,Communication,,SQL
+JD032,Frontend Developer Intern,HTML; Git; React; JavaScript,,,CSS
+JD033,Backend Developer Intern,Node.js; Postgres; Python; Git,,,REST APIs
+JD034,Content Writer Intern,WordPress; Content Writing; Research; SEO,,,
+JD035,Marketing Intern,Google Analytics; Canva; Email Marketing; Social Media Marketing; Copywriting,Blockchain,,
+JD036,UI/UX Design Intern,Wireframing; Figma; User Research,,,Design Systems
+JD037,Finance Intern,Financial Modelling; Accounting; Tally,,,GST
+JD038,Machine Learning Intern,SQL; Python; Machine Learning; Pandas; PyTorch; Statistics,,,
+JD039,Customer Support Intern,Zendesk; Written English; Microsoft Excel; Customer Support,Teamwork,,
+JD040,HR Intern,Recruiting; Microsoft Excel; Interviewing; HR Operations,Leadership; SAP,,
+JD041,Data Analyst Intern,Data Cleaning; Microsoft Excel,Machine Learning,Power BI,SQL
+JD042,Frontend Developer Intern,JavaScript; Git; React,,,CSS
+JD043,Backend Developer Intern,Node; Git,,REST APIs; PostgreSQL,
+JD044,Content Writer Intern,Research; Content Writing; SEO,SAP,Copy Editing,
+JD045,Marketing Intern,Email Marketing; Social Media,,Copywriting,Canva
+JD046,UI/UX Design Intern,Wireframing; Prototyping; User Research,Problem Solving,Design Systems; Figma,
+JD047,Finance Intern,Accounting; Excel; Tally; GST; Financial Modeling,SAP,,
+JD048,Machine Learning Intern,PyTorch; SQL; Statistics; Python; Pandas; ML,,,
+JD049,Customer Support Intern,Written English; Zendesk,,Microsoft Excel; Customer Support,
+JD050,HR Intern,Interviewing; Excel; HR Operations; Recruiting,,,

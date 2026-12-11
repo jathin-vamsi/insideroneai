@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Skill-tag audit</title>
+<style>
+  @page { size: A4; margin: 10mm 11mm 9mm 11mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Liberation Serif", "DejaVu Serif", Georgia, serif;
+         font-size: 8.9pt; line-height: 1.21; color: #111; margin: 0; }
+  h1 { font-family: "Liberation Sans", Arial, sans-serif; font-size: 13.6pt;
+       margin: 0 0 0.7mm 0; }
+  .sub { font-family: "Liberation Sans", Arial, sans-serif; font-size: 7.8pt;
+         color: #555; margin: 0 0 2mm 0; }
+  h2 { font-family: "Liberation Sans", Arial, sans-serif; font-size: 9.6pt;
+       margin: 2.4mm 0 0.9mm 0; padding-bottom: 0.4mm;
+       border-bottom: 0.5pt solid #bbb; }
+  p { margin: 0 0 1.2mm 0; }
+  ul { margin: 0 0 1.2mm 0; padding-left: 4mm; }
+  li { margin: 0 0 0.5mm 0; }
+  table { width: 100%; border-collapse: collapse; margin: 0.4mm 0 1.4mm 0;
+          font-size: 8.0pt; }
+  th, td { text-align: left; padding: 0.6mm 1.2mm; border-bottom: 0.4pt solid #ccc;
+           vertical-align: top; }
+  th { background: #efefef; font-family: "Liberation Sans", Arial, sans-serif;
+       font-size: 7.7pt; }
+  td.n { text-align: right; white-space: nowrap; }
+  td.c { text-align: left; white-space: nowrap; }
+  .tag { font-family: "Liberation Mono", monospace; font-size: 7.8pt; }
+  .box { background: #f5f5f5; border-left: 2pt solid #333; padding: 1.2mm 2.2mm;
+         margin: 0.8mm 0 1.4mm 0; }
+  .small { font-size: 7.9pt; color: #444; }
+  .foot { margin-top: 1.4mm; border-top: 0.5pt solid #bbb; padding-top: 0.9mm;
+          font-size: 7.1pt; color: #666; }
+</style>
+</head>
+<body>
+
+<h1>Skill-tag audit: 50 job descriptions, 200 model tags</h1>
+<p class="sub">InsiderOne AI/ML intern work sample &middot; 50 JDs &middot; 54-skill vocabulary &middot; labels, counts and code attached</p>
+
+<h2>1. The check</h2>
+<p>A tag is <b>correct</b> only if it passes both tests: <b>(R1) vocabulary</b> &mdash; it maps 1:1 to one of the 54 skills
+(<span class="tag">Node&rarr;Node.js, Excel&rarr;Microsoft Excel, JS&rarr;JavaScript, Postgres&rarr;PostgreSQL, API&rarr;REST APIs,
+ML&rarr;Machine Learning, Social Media&rarr;Social Media Marketing, Financial Modeling&rarr;Financial Modelling</span>);
+and <b>(R2) evidence</b> &mdash; the description names it as required or nice-to-have. Required clauses: <i>&ldquo;who knows&rdquo;,
+&ldquo;comfortable with&rdquo;, &ldquo;You will use &hellip; every day&rdquo;, &ldquo;Required:&rdquo;</i>. Nice clauses: <i>&ldquo;Bonus if you have used&rdquo;,
+&ldquo;Nice to have:&rdquo;, &ldquo;&hellip; is a plus, not a must&rdquo;</i>. <b>Wrong (R3)</b> = not in the vocabulary, or never named in that JD.
+<b>Missing (R4)</b> = named as required with no tag; a missing nice-to-have is recorded but not a defect, and a correctly named
+nice-to-have tag is still correct. <b>(R5)</b> &ldquo;Good communication matters in this team&rdquo; is boilerplate in all 50 JDs and is never
+evidence; &ldquo;Written English&rdquo; counts only when a clause lists it. Rules were fixed before scoring; every label row carries its rule,
+evidence quote and reason.</p>
+
+<h2>2. The numbers</h2>
+<table>
+  <tr><th>Measure</th><th>Result</th><th>Basis</th></tr>
+  <tr><td>Tag precision</td><td class="n"><b>86.0%</b></td><td>172 of 200 tags correct</td></tr>
+  <tr><td>Wrong tags</td><td class="n"><b>28</b></td><td>16 not in vocabulary + 12 never named</td></tr>
+  <tr><td>Required-skill recall</td><td class="n"><b>85.9%</b></td><td>152 of 177 required mentions tagged; 25 missed</td></tr>
+  <tr><td>Nice-to-have coverage</td><td class="n">20 / 50</td><td>30 omitted, none counted as defects</td></tr>
+  <tr><td>JDs with a fully correct tag set</td><td class="n"><b>14 / 50</b></td><td>no wrong tag and no missed required skill</td></tr>
+  <tr><td>JDs with at least one error</td><td class="n">36 / 50</td><td>25 have a wrong tag, 20 miss a required skill</td></tr>
+</table>
+<p class="small">Sensitivity: exact list strings, precision 77.0% / required recall 75.7%; required-only scoring, precision 76.0%; strictest
+reading 67.0%. The 67&ndash;86% spread is almost entirely 18 off-list spellings (9% of tags) and 20 correct nice-only tags. Precision and
+per-JD usability diverge: 86% of tags are right, but only 28% of descriptions are clean.</p>
+
+<h2>3. Three ways it fails</h2>
+<table>
+  <tr><th>Pattern</th><th>Count</th><th>Examples (jd_id: tag)</th></tr>
+  <tr><td><b>P1 &mdash; not in the controlled vocabulary</b></td><td class="c">16 tags<br>16 JDs</td>
+      <td>JD003 Leadership, JD023 Communication, JD040 Leadership, JD008 Time Management</td></tr>
+  <tr><td><b>P2 &mdash; in vocabulary, never named</b></td><td class="c">12 tags<br>12 JDs</td>
+      <td>JD004 SAP, JD007 Kubernetes, JD018 Blockchain, JD041 Machine Learning</td></tr>
+  <tr><td><b>P3 &mdash; required skill omitted</b></td><td class="c">25 mentions<br>20 JDs</td>
+      <td>JD002 React, JD043 PostgreSQL + REST APIs, JD046 Design Systems + Figma, JD027 Accounting + GST</td></tr>
+</table>
+<p><b>P1 &mdash; un-matchable soft skills.</b> Leadership (7), Teamwork (3), Problem Solving (3), Communication (2), Time Management (1).
+None is in the 54 skills, so no student can hold the tag; the shared &ldquo;good communication&rdquo; boilerplate is the visible source, and JD003 pays
+for it by missing required Git. <b>P2 &mdash; valid skills in the wrong job.</b> SAP in four content/finance/HR JDs, Kubernetes in finance,
+frontend and marketing JDs, Blockchain in ML, HR and marketing JDs, Machine Learning in a marketing and a data-analyst JD: real strings, zero support, wrong candidates pulled in.
+<b>P3 &mdash; omissions.</b> JD043 emits two tags for three required skills, JD045 and JD049 two for three; JD010 emits one for three. It is not
+end-of-list truncation &mdash; 15 of 25 misses are the first two items; the ~4-tag budget is spent on noise or stops early. The 18 off-list
+spellings are also a mechanical defect: semantically right, but they break exact matching.</p>
+
+<h2>4. The first fix</h2>
+<div class="box">
+<b>Gate every tag on vocabulary plus a supporting quote.</b> Normalise to the 54 skills, then keep a tag only if its canonical name appears
+in a requirement or nice-to-have clause of that JD; otherwise drop it.
+</div>
+<p>First because it is deterministic, needs no retraining or new labels, and removes <b>28 of 28</b> false positives in sample: P1 fails the
+vocabulary test, P2 the evidence test. Expected effect: precision 86.0% &rarr; 100%, required recall unchanged 85.9%, F1 0.86 &rarr; 0.92.
+Four checks: (1) re-run the 50 and confirm no correct tag is dropped; (2) hand-review all 28 drops plus 20 retained tags; (3) hold out 20
+JDs, label before/after, compare precision and recall; (4) monitor the weekly drop rate. Cost: a lexical gate suppresses implied skills
+(&ldquo;build APIs&rdquo; without &ldquo;REST APIs&rdquo;) and the alias list needs upkeep; it also does nothing for P3. The second fix is therefore one
+extraction per requirement-clause item, connectors included, then re-measure recall. <b>Limits:</b> synthetic template, 50 rows, one
+annotator &mdash; directional, not statistically stable.</p>
+
+<p class="foot">Files: <span class="tag">labels.xlsx</span> (by_jd, labels, jd_summary, summary, sensitivity, patterns, vocabulary) &middot;
+<span class="tag">labels.csv</span>, <span class="tag">jd_summary.csv</span>, <span class="tag">summary.csv</span>,
+<span class="tag">sensitivity.csv</span>, <span class="tag">patterns.csv</span> &middot; <span class="tag">audit.py</span> regenerates every
+number from the two supplied CSVs and asserts that the summary reconciles to the label rows.</p>
+
+</body>
+</html>

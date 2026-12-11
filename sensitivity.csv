@@ -1,0 +1,5 @@
+policy,correct,wrong,precision,required_missed,required_recall
+normalised / nice-to-have included,172,28,0.860,25,0.859
+normalised / required only,152,48,0.760,25,0.859
+exact string / nice-to-have included,154,46,0.770,43,0.757
+exact string / required only,134,66,0.670,43,0.757

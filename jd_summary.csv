@@ -1,0 +1,51 @@
+jd_id,title,n_tags,n_correct,n_wrong,n_missed_required,n_missed_nice,n_required,n_nice,tag_precision,required_recall,fully_correct,tags_right,tags_wrong,skills_missing_required,skills_missing_nice
+JD001,Data Analyst Intern,4,3,1,0,1,3,1,0.75,1.0,N,Statistics; Microsoft Excel; Python,Teamwork,,Data Cleaning
+JD002,Frontend Developer Intern,3,3,0,1,1,4,1,1.0,0.75,N,TypeScript; JavaScript; CSS,,React,HTML
+JD003,Backend Developer Intern,5,4,1,1,1,5,1,0.8,0.8,N,REST APIs; PostgreSQL; Node; Docker,Leadership,Git,Python
+JD004,Content Writer Intern,5,4,1,0,0,3,1,0.8,1.0,N,SEO; WordPress; Research; Content Writing,SAP,,
+JD005,Marketing Intern,6,5,1,0,0,4,1,0.8333,1.0,N,Email Marketing; Google Analytics; Canva; Copywriting; Social Media Marketing,Machine Learning,,
+JD006,UI/UX Design Intern,4,4,0,0,1,4,1,1.0,1.0,Y,Design Systems; User Research; Wireframing; Figma,,,Prototyping
+JD007,Finance Intern,5,4,1,0,1,4,1,0.8,1.0,N,Financial Modeling; Accounting; Microsoft Excel; GST,Kubernetes,,Tally
+JD008,Machine Learning Intern,5,4,1,1,1,5,1,0.8,0.8,N,Python; Statistics; SQL; PyTorch,Time Management,Machine Learning,Pandas
+JD009,Customer Support Intern,3,3,0,1,0,3,1,1.0,0.6667,N,Zendesk; Customer Support; Written English,,Microsoft Excel,
+JD010,HR Intern,1,1,0,2,1,3,1,1.0,0.3333,N,Recruiting,,Interviewing; HR Operations,Microsoft Excel
+JD011,Data Analyst Intern,7,6,1,0,0,5,1,0.8571,1.0,N,SQL; Power BI; Data Cleaning; Python; Tableau; Microsoft Excel,Leadership,,
+JD012,Frontend Developer Intern,4,3,1,0,1,3,1,0.75,1.0,N,TypeScript; CSS; Git,Kubernetes,,HTML
+JD013,Backend Developer Intern,3,2,1,1,1,3,1,0.6667,0.6667,N,Python; Node,Problem Solving,PostgreSQL,Docker
+JD014,Content Writer Intern,2,2,0,1,1,3,1,1.0,0.6667,N,Research; SEO,,Content Writing,WordPress
+JD015,Marketing Intern,4,3,1,1,1,4,1,0.75,0.75,N,Email Marketing; Copywriting; Google Analytics,Leadership,Canva,Social Media Marketing
+JD016,UI/UX Design Intern,2,2,0,1,1,3,1,1.0,0.6667,N,Prototyping; Design Systems,,Figma,Wireframing
+JD017,Finance Intern,3,3,0,0,1,3,1,1.0,1.0,Y,Tally; Accounting; Financial Modeling,,,GST
+JD018,Machine Learning Intern,5,4,1,0,1,4,1,0.8,1.0,N,Pandas; SQL; Machine Learning; PyTorch,Blockchain,,Statistics
+JD019,Customer Support Intern,3,2,1,1,1,3,1,0.6667,0.6667,N,Microsoft Excel; Customer Support,Teamwork,Written English,Zendesk
+JD020,HR Intern,3,3,0,0,1,3,1,1.0,1.0,Y,Recruiting; Interviewing; Excel,,,HR Operations
+JD021,Data Analyst Intern,4,4,0,0,1,4,1,1.0,1.0,Y,Tableau; Data Cleaning; SQL; Statistics,,,Python
+JD022,Frontend Developer Intern,5,5,0,1,0,5,1,1.0,0.8,N,Git; React; CSS; TypeScript; JS,,HTML,
+JD023,Backend Developer Intern,6,5,1,0,0,4,1,0.8333,1.0,N,Node; Docker; API; Python; PostgreSQL,Communication,,
+JD024,Content Writer Intern,3,3,0,0,1,3,1,1.0,1.0,Y,WordPress; Copy Editing; SEO,,,Research
+JD025,Marketing Intern,5,3,2,0,1,3,1,0.6,1.0,N,Email Marketing; Google Analytics; Canva,Leadership; Kubernetes,,Social Media Marketing
+JD026,UI/UX Design Intern,4,3,1,0,1,3,1,0.75,1.0,N,Design Systems; Wireframing; Figma,Leadership,,Prototyping
+JD027,Finance Intern,3,2,1,2,1,4,1,0.6667,0.5,N,Tally; Financial Modeling,Problem Solving,GST; Accounting,Microsoft Excel
+JD028,Machine Learning Intern,3,3,0,1,0,3,1,1.0,0.6667,N,Pandas; Python; PyTorch,,Machine Learning,
+JD029,Customer Support Intern,3,3,0,1,0,3,1,1.0,0.6667,N,Microsoft Excel; Written English; Customer Support,,Zendesk,
+JD030,HR Intern,5,3,2,0,1,3,1,0.6,1.0,N,Excel; Recruiting; HR Operations,Blockchain; Leadership,,Interviewing
+JD031,Data Analyst Intern,5,4,1,0,1,4,1,0.8,1.0,N,Data Cleaning; Python; Excel; Statistics,Communication,,SQL
+JD032,Frontend Developer Intern,4,4,0,0,1,4,1,1.0,1.0,Y,HTML; Git; React; JavaScript,,,CSS
+JD033,Backend Developer Intern,4,4,0,0,1,4,1,1.0,1.0,Y,Node.js; Postgres; Python; Git,,,REST APIs
+JD034,Content Writer Intern,4,4,0,0,0,3,1,1.0,1.0,Y,WordPress; Content Writing; Research; SEO,,,
+JD035,Marketing Intern,6,5,1,0,0,4,1,0.8333,1.0,N,Google Analytics; Canva; Email Marketing; Social Media Marketing; Copywriting,Blockchain,,
+JD036,UI/UX Design Intern,3,3,0,0,1,3,1,1.0,1.0,Y,Wireframing; Figma; User Research,,,Design Systems
+JD037,Finance Intern,3,3,0,0,1,3,1,1.0,1.0,Y,Financial Modelling; Accounting; Tally,,,GST
+JD038,Machine Learning Intern,6,6,0,0,0,5,1,1.0,1.0,Y,SQL; Python; Machine Learning; Pandas; PyTorch; Statistics,,,
+JD039,Customer Support Intern,5,4,1,0,0,3,1,0.8,1.0,N,Zendesk; Written English; Microsoft Excel; Customer Support,Teamwork,,
+JD040,HR Intern,6,4,2,0,0,3,1,0.6667,1.0,N,Recruiting; Microsoft Excel; Interviewing; HR Operations,Leadership; SAP,,
+JD041,Data Analyst Intern,3,2,1,1,1,3,1,0.6667,0.6667,N,Data Cleaning; Microsoft Excel,Machine Learning,Power BI,SQL
+JD042,Frontend Developer Intern,3,3,0,0,1,3,1,1.0,1.0,Y,JavaScript; Git; React,,,CSS
+JD043,Backend Developer Intern,2,2,0,2,0,3,1,1.0,0.3333,N,Node; Git,,REST APIs; PostgreSQL,
+JD044,Content Writer Intern,4,3,1,1,0,3,1,0.75,0.6667,N,Research; Content Writing; SEO,SAP,Copy Editing,
+JD045,Marketing Intern,2,2,0,1,1,3,1,1.0,0.6667,N,Email Marketing; Social Media,,Copywriting,Canva
+JD046,UI/UX Design Intern,4,3,1,2,0,4,1,0.75,0.5,N,Wireframing; Prototyping; User Research,Problem Solving,Design Systems; Figma,
+JD047,Finance Intern,6,5,1,0,0,4,1,0.8333,1.0,N,Accounting; Excel; Tally; GST; Financial Modeling,SAP,,
+JD048,Machine Learning Intern,6,6,0,0,0,5,1,1.0,1.0,Y,PyTorch; SQL; Statistics; Python; Pandas; ML,,,
+JD049,Customer Support Intern,2,2,0,2,0,3,1,1.0,0.3333,N,Written English; Zendesk,,Microsoft Excel; Customer Support,
+JD050,HR Intern,4,4,0,0,0,3,1,1.0,1.0,Y,Interviewing; Excel; HR Operations; Recruiting,,,

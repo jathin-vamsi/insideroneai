@@ -1,0 +1,21 @@
+metric,value,numerator,denominator,rule
+job descriptions,50,50,,
+model tags emitted,200,200,,one row per tag in model_tags
+tags per JD (mean),4.0,200,50,
+correct tags,172,172,200,R1+R2
+wrong tags,28,28,200,R3
+  wrong: not in vocabulary (P1),16,16,28,R3
+  wrong: not named in JD (P2),12,12,28,R3
+tag precision,0.860,172,200,correct / emitted
+required skill mentions,177,177,,R6
+required mentions covered,152,152,177,
+required mentions missed (P3),25,25,177,R4
+required recall,0.859,152,177,
+nice-to-have mentions,50,50,,R6
+nice-to-have mentions covered,20,20,50,
+nice-to-have mentions missed (not a defect),30,30,50,R4
+JDs with a fully correct tag set,14,14,50,"no wrong tag, no missed required"
+JDs with >=1 wrong tag,25,25,50,
+JDs with >=1 missed required skill,20,20,50,
+JDs with >=1 error of any kind,36,36,50,
+in-vocabulary tags using non-list spelling (drift),18,18,200,R1 alias map; exact-string policy in sensitivity

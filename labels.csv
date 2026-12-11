@@ -1,0 +1,256 @@
+jd_id,title,item_type,model_tag,canonical_skill,in_vocabulary,exact_list_spelling,level,evidence_quote,verdict,pattern,reason
+JD001,Data Analyst Intern,model_tag,Statistics,Statistics,Y,Y,required,"We need someone who knows Python, Statistics and Microsoft Excel.",correct,,Named as required.
+JD001,Data Analyst Intern,model_tag,Microsoft Excel,Microsoft Excel,Y,Y,required,"We need someone who knows Python, Statistics and Microsoft Excel.",correct,,Named as required.
+JD001,Data Analyst Intern,model_tag,Teamwork,,N,N,n/a,,wrong_not_in_vocabulary,P1,"Not one of the 54 skills, so it can never match a student tag."
+JD001,Data Analyst Intern,model_tag,Python,Python,Y,Y,required,"We need someone who knows Python, Statistics and Microsoft Excel.",correct,,Named as required.
+JD001,Data Analyst Intern,missing_skill,,Data Cleaning,Y,Y,nice,"Data Cleaning is a plus, not a must.",missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD002,Frontend Developer Intern,model_tag,TypeScript,TypeScript,Y,Y,required,"You will use React, TypeScript, CSS and JavaScript every day.",correct,,Named as required.
+JD002,Frontend Developer Intern,model_tag,JavaScript,JavaScript,Y,Y,required,"You will use React, TypeScript, CSS and JavaScript every day.",correct,,Named as required.
+JD002,Frontend Developer Intern,model_tag,CSS,CSS,Y,Y,required,"You will use React, TypeScript, CSS and JavaScript every day.",correct,,Named as required.
+JD002,Frontend Developer Intern,missing_skill,,React,Y,Y,required,"You will use React, TypeScript, CSS and JavaScript every day.",missed_required,P3,"Named as required, but no tag carries it."
+JD002,Frontend Developer Intern,missing_skill,,HTML,Y,Y,nice,Nice to have: HTML.,missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD003,Backend Developer Intern,model_tag,REST APIs,REST APIs,Y,Y,required,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",correct,,Named as required.
+JD003,Backend Developer Intern,model_tag,PostgreSQL,PostgreSQL,Y,Y,required,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",correct,,Named as required.
+JD003,Backend Developer Intern,model_tag,Node,Node.js,Y,N,required,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",correct,,Named as required; spelling normalised from 'Node' to 'Node.js'.
+JD003,Backend Developer Intern,model_tag,Leadership,,N,N,n/a,,wrong_not_in_vocabulary,P1,"Not one of the 54 skills, so it can never match a student tag."
+JD003,Backend Developer Intern,model_tag,Docker,Docker,Y,Y,required,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",correct,,Named as required.
+JD003,Backend Developer Intern,missing_skill,,Git,Y,Y,required,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git.",missed_required,P3,"Named as required, but no tag carries it."
+JD003,Backend Developer Intern,missing_skill,,Python,Y,Y,nice,Bonus if you have used Python.,missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD004,Content Writer Intern,model_tag,SEO,SEO,Y,Y,nice,Bonus if you have used SEO.,correct,,Named as nice.
+JD004,Content Writer Intern,model_tag,WordPress,WordPress,Y,Y,required,"We need someone who knows Content Writing, Research and WordPress.",correct,,Named as required.
+JD004,Content Writer Intern,model_tag,Research,Research,Y,Y,required,"We need someone who knows Content Writing, Research and WordPress.",correct,,Named as required.
+JD004,Content Writer Intern,model_tag,Content Writing,Content Writing,Y,Y,required,"We need someone who knows Content Writing, Research and WordPress.",correct,,Named as required.
+JD004,Content Writer Intern,model_tag,SAP,SAP,Y,Y,n/a,,wrong_unsupported,P2,"Valid skill, but never named in this description."
+JD005,Marketing Intern,model_tag,Email Marketing,Email Marketing,Y,Y,required,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",correct,,Named as required.
+JD005,Marketing Intern,model_tag,Google Analytics,Google Analytics,Y,Y,required,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",correct,,Named as required.
+JD005,Marketing Intern,model_tag,Canva,Canva,Y,Y,required,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",correct,,Named as required.
+JD005,Marketing Intern,model_tag,Copywriting,Copywriting,Y,Y,required,"We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics.",correct,,Named as required.
+JD005,Marketing Intern,model_tag,Machine Learning,Machine Learning,Y,Y,n/a,,wrong_unsupported,P2,"Valid skill, but never named in this description."
+JD005,Marketing Intern,model_tag,Social Media Marketing,Social Media Marketing,Y,Y,nice,Bonus if you have used Social Media Marketing.,correct,,Named as nice.
+JD006,UI/UX Design Intern,model_tag,Design Systems,Design Systems,Y,Y,required,"You will use Wireframing, User Research, Figma and Design Systems every day.",correct,,Named as required.
+JD006,UI/UX Design Intern,model_tag,User Research,User Research,Y,Y,required,"You will use Wireframing, User Research, Figma and Design Systems every day.",correct,,Named as required.
+JD006,UI/UX Design Intern,model_tag,Wireframing,Wireframing,Y,Y,required,"You will use Wireframing, User Research, Figma and Design Systems every day.",correct,,Named as required.
+JD006,UI/UX Design Intern,model_tag,Figma,Figma,Y,Y,required,"You will use Wireframing, User Research, Figma and Design Systems every day.",correct,,Named as required.
+JD006,UI/UX Design Intern,missing_skill,,Prototyping,Y,Y,nice,Nice to have: Prototyping.,missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD007,Finance Intern,model_tag,Financial Modeling,Financial Modelling,Y,N,required,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",correct,,Named as required; spelling normalised from 'Financial Modeling' to 'Financial Modelling'.
+JD007,Finance Intern,model_tag,Accounting,Accounting,Y,Y,required,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",correct,,Named as required.
+JD007,Finance Intern,model_tag,Microsoft Excel,Microsoft Excel,Y,Y,required,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",correct,,Named as required.
+JD007,Finance Intern,model_tag,GST,GST,Y,Y,required,"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST.",correct,,Named as required.
+JD007,Finance Intern,model_tag,Kubernetes,Kubernetes,Y,Y,n/a,,wrong_unsupported,P2,"Valid skill, but never named in this description."
+JD007,Finance Intern,missing_skill,,Tally,Y,Y,nice,Bonus if you have used Tally.,missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD008,Machine Learning Intern,model_tag,Python,Python,Y,Y,required,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",correct,,Named as required.
+JD008,Machine Learning Intern,model_tag,Statistics,Statistics,Y,Y,required,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",correct,,Named as required.
+JD008,Machine Learning Intern,model_tag,SQL,SQL,Y,Y,required,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",correct,,Named as required.
+JD008,Machine Learning Intern,model_tag,Time Management,,N,N,n/a,,wrong_not_in_vocabulary,P1,"Not one of the 54 skills, so it can never match a student tag."
+JD008,Machine Learning Intern,model_tag,PyTorch,PyTorch,Y,Y,required,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",correct,,Named as required.
+JD008,Machine Learning Intern,missing_skill,,Machine Learning,Y,Y,required,"You will use PyTorch, Python, SQL, Machine Learning and Statistics every day.",missed_required,P3,"Named as required, but no tag carries it."
+JD008,Machine Learning Intern,missing_skill,,Pandas,Y,Y,nice,Bonus if you have used Pandas.,missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD009,Customer Support Intern,model_tag,Zendesk,Zendesk,Y,Y,nice,Bonus if you have used Zendesk.,correct,,Named as nice.
+JD009,Customer Support Intern,model_tag,Customer Support,Customer Support,Y,Y,required,"We need someone who knows Customer Support, Microsoft Excel and Written English.",correct,,Named as required.
+JD009,Customer Support Intern,model_tag,Written English,Written English,Y,Y,required,"We need someone who knows Customer Support, Microsoft Excel and Written English.",correct,,Named as required.
+JD009,Customer Support Intern,missing_skill,,Microsoft Excel,Y,Y,required,"We need someone who knows Customer Support, Microsoft Excel and Written English.",missed_required,P3,"Named as required, but no tag carries it."
+JD010,HR Intern,model_tag,Recruiting,Recruiting,Y,Y,required,"You will use Recruiting, Interviewing and HR Operations every day.",correct,,Named as required.
+JD010,HR Intern,missing_skill,,Interviewing,Y,Y,required,"You will use Recruiting, Interviewing and HR Operations every day.",missed_required,P3,"Named as required, but no tag carries it."
+JD010,HR Intern,missing_skill,,HR Operations,Y,Y,required,"You will use Recruiting, Interviewing and HR Operations every day.",missed_required,P3,"Named as required, but no tag carries it."
+JD010,HR Intern,missing_skill,,Microsoft Excel,Y,Y,nice,"Microsoft Excel is a plus, not a must.",missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD011,Data Analyst Intern,model_tag,SQL,SQL,Y,Y,required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",correct,,Named as required.
+JD011,Data Analyst Intern,model_tag,Power BI,Power BI,Y,Y,required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",correct,,Named as required.
+JD011,Data Analyst Intern,model_tag,Data Cleaning,Data Cleaning,Y,Y,required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",correct,,Named as required.
+JD011,Data Analyst Intern,model_tag,Leadership,,N,N,n/a,,wrong_not_in_vocabulary,P1,"Not one of the 54 skills, so it can never match a student tag."
+JD011,Data Analyst Intern,model_tag,Python,Python,Y,Y,nice,Bonus if you have used Python.,correct,,Named as nice.
+JD011,Data Analyst Intern,model_tag,Tableau,Tableau,Y,Y,required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",correct,,Named as required.
+JD011,Data Analyst Intern,model_tag,Microsoft Excel,Microsoft Excel,Y,Y,required,"You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI.",correct,,Named as required.
+JD012,Frontend Developer Intern,model_tag,TypeScript,TypeScript,Y,Y,required,"You will use CSS, TypeScript and Git every day.",correct,,Named as required.
+JD012,Frontend Developer Intern,model_tag,Kubernetes,Kubernetes,Y,Y,n/a,,wrong_unsupported,P2,"Valid skill, but never named in this description."
+JD012,Frontend Developer Intern,model_tag,CSS,CSS,Y,Y,required,"You will use CSS, TypeScript and Git every day.",correct,,Named as required.
+JD012,Frontend Developer Intern,model_tag,Git,Git,Y,Y,required,"You will use CSS, TypeScript and Git every day.",correct,,Named as required.
+JD012,Frontend Developer Intern,missing_skill,,HTML,Y,Y,nice,Bonus if you have used HTML.,missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD013,Backend Developer Intern,model_tag,Problem Solving,,N,N,n/a,,wrong_not_in_vocabulary,P1,"Not one of the 54 skills, so it can never match a student tag."
+JD013,Backend Developer Intern,model_tag,Python,Python,Y,Y,required,"You will use Node.js, PostgreSQL and Python every day.",correct,,Named as required.
+JD013,Backend Developer Intern,model_tag,Node,Node.js,Y,N,required,"You will use Node.js, PostgreSQL and Python every day.",correct,,Named as required; spelling normalised from 'Node' to 'Node.js'.
+JD013,Backend Developer Intern,missing_skill,,PostgreSQL,Y,Y,required,"You will use Node.js, PostgreSQL and Python every day.",missed_required,P3,"Named as required, but no tag carries it."
+JD013,Backend Developer Intern,missing_skill,,Docker,Y,Y,nice,Nice to have: Docker.,missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD014,Content Writer Intern,model_tag,Research,Research,Y,Y,required,"We need someone who knows Research, SEO and Content Writing.",correct,,Named as required.
+JD014,Content Writer Intern,model_tag,SEO,SEO,Y,Y,required,"We need someone who knows Research, SEO and Content Writing.",correct,,Named as required.
+JD014,Content Writer Intern,missing_skill,,Content Writing,Y,Y,required,"We need someone who knows Research, SEO and Content Writing.",missed_required,P3,"Named as required, but no tag carries it."
+JD014,Content Writer Intern,missing_skill,,WordPress,Y,Y,nice,"WordPress is a plus, not a must.",missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD015,Marketing Intern,model_tag,Email Marketing,Email Marketing,Y,Y,required,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",correct,,Named as required.
+JD015,Marketing Intern,model_tag,Copywriting,Copywriting,Y,Y,required,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",correct,,Named as required.
+JD015,Marketing Intern,model_tag,Leadership,,N,N,n/a,,wrong_not_in_vocabulary,P1,"Not one of the 54 skills, so it can never match a student tag."
+JD015,Marketing Intern,model_tag,Google Analytics,Google Analytics,Y,Y,required,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",correct,,Named as required.
+JD015,Marketing Intern,missing_skill,,Canva,Y,Y,required,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva.",missed_required,P3,"Named as required, but no tag carries it."
+JD015,Marketing Intern,missing_skill,,Social Media Marketing,Y,Y,nice,Bonus if you have used Social Media Marketing.,missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD016,UI/UX Design Intern,model_tag,Prototyping,Prototyping,Y,Y,required,"You must be comfortable with Prototyping, Figma and Design Systems.",correct,,Named as required.
+JD016,UI/UX Design Intern,model_tag,Design Systems,Design Systems,Y,Y,required,"You must be comfortable with Prototyping, Figma and Design Systems.",correct,,Named as required.
+JD016,UI/UX Design Intern,missing_skill,,Figma,Y,Y,required,"You must be comfortable with Prototyping, Figma and Design Systems.",missed_required,P3,"Named as required, but no tag carries it."
+JD016,UI/UX Design Intern,missing_skill,,Wireframing,Y,Y,nice,Nice to have: Wireframing.,missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD017,Finance Intern,model_tag,Tally,Tally,Y,Y,required,"Required: Tally, Accounting and Financial Modelling.",correct,,Named as required.
+JD017,Finance Intern,model_tag,Accounting,Accounting,Y,Y,required,"Required: Tally, Accounting and Financial Modelling.",correct,,Named as required.
+JD017,Finance Intern,model_tag,Financial Modeling,Financial Modelling,Y,N,required,"Required: Tally, Accounting and Financial Modelling.",correct,,Named as required; spelling normalised from 'Financial Modeling' to 'Financial Modelling'.
+JD017,Finance Intern,missing_skill,,GST,Y,Y,nice,Bonus if you have used GST.,missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD018,Machine Learning Intern,model_tag,Pandas,Pandas,Y,Y,required,"Required: Machine Learning, Pandas, SQL and PyTorch.",correct,,Named as required.
+JD018,Machine Learning Intern,model_tag,SQL,SQL,Y,Y,required,"Required: Machine Learning, Pandas, SQL and PyTorch.",correct,,Named as required.
+JD018,Machine Learning Intern,model_tag,Machine Learning,Machine Learning,Y,Y,required,"Required: Machine Learning, Pandas, SQL and PyTorch.",correct,,Named as required.
+JD018,Machine Learning Intern,model_tag,PyTorch,PyTorch,Y,Y,required,"Required: Machine Learning, Pandas, SQL and PyTorch.",correct,,Named as required.
+JD018,Machine Learning Intern,model_tag,Blockchain,Blockchain,Y,Y,n/a,,wrong_unsupported,P2,"Valid skill, but never named in this description."
+JD018,Machine Learning Intern,missing_skill,,Statistics,Y,Y,nice,Bonus if you have used Statistics.,missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD019,Customer Support Intern,model_tag,Microsoft Excel,Microsoft Excel,Y,Y,required,"We need someone who knows Microsoft Excel, Customer Support and Written English.",correct,,Named as required.
+JD019,Customer Support Intern,model_tag,Teamwork,,N,N,n/a,,wrong_not_in_vocabulary,P1,"Not one of the 54 skills, so it can never match a student tag."
+JD019,Customer Support Intern,model_tag,Customer Support,Customer Support,Y,Y,required,"We need someone who knows Microsoft Excel, Customer Support and Written English.",correct,,Named as required.
+JD019,Customer Support Intern,missing_skill,,Written English,Y,Y,required,"We need someone who knows Microsoft Excel, Customer Support and Written English.",missed_required,P3,"Named as required, but no tag carries it."
+JD019,Customer Support Intern,missing_skill,,Zendesk,Y,Y,nice,Bonus if you have used Zendesk.,missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD020,HR Intern,model_tag,Recruiting,Recruiting,Y,Y,required,"We need someone who knows Recruiting, Microsoft Excel and Interviewing.",correct,,Named as required.
+JD020,HR Intern,model_tag,Interviewing,Interviewing,Y,Y,required,"We need someone who knows Recruiting, Microsoft Excel and Interviewing.",correct,,Named as required.
+JD020,HR Intern,model_tag,Excel,Microsoft Excel,Y,N,required,"We need someone who knows Recruiting, Microsoft Excel and Interviewing.",correct,,Named as required; spelling normalised from 'Excel' to 'Microsoft Excel'.
+JD020,HR Intern,missing_skill,,HR Operations,Y,Y,nice,"HR Operations is a plus, not a must.",missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD021,Data Analyst Intern,model_tag,Tableau,Tableau,Y,Y,required,"Required: SQL, Tableau, Data Cleaning and Statistics.",correct,,Named as required.
+JD021,Data Analyst Intern,model_tag,Data Cleaning,Data Cleaning,Y,Y,required,"Required: SQL, Tableau, Data Cleaning and Statistics.",correct,,Named as required.
+JD021,Data Analyst Intern,model_tag,SQL,SQL,Y,Y,required,"Required: SQL, Tableau, Data Cleaning and Statistics.",correct,,Named as required.
+JD021,Data Analyst Intern,model_tag,Statistics,Statistics,Y,Y,required,"Required: SQL, Tableau, Data Cleaning and Statistics.",correct,,Named as required.
+JD021,Data Analyst Intern,missing_skill,,Python,Y,Y,nice,Nice to have: Python.,missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD022,Frontend Developer Intern,model_tag,Git,Git,Y,Y,nice,"Git is a plus, not a must.",correct,,Named as nice.
+JD022,Frontend Developer Intern,model_tag,React,React,Y,Y,required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",correct,,Named as required.
+JD022,Frontend Developer Intern,model_tag,CSS,CSS,Y,Y,required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",correct,,Named as required.
+JD022,Frontend Developer Intern,model_tag,TypeScript,TypeScript,Y,Y,required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",correct,,Named as required.
+JD022,Frontend Developer Intern,model_tag,JS,JavaScript,Y,N,required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",correct,,Named as required; spelling normalised from 'JS' to 'JavaScript'.
+JD022,Frontend Developer Intern,missing_skill,,HTML,Y,Y,required,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript.",missed_required,P3,"Named as required, but no tag carries it."
+JD023,Backend Developer Intern,model_tag,Node,Node.js,Y,N,required,"We need someone who knows Python, Docker, Node.js and REST APIs.",correct,,Named as required; spelling normalised from 'Node' to 'Node.js'.
+JD023,Backend Developer Intern,model_tag,Docker,Docker,Y,Y,required,"We need someone who knows Python, Docker, Node.js and REST APIs.",correct,,Named as required.
+JD023,Backend Developer Intern,model_tag,API,REST APIs,Y,N,required,"We need someone who knows Python, Docker, Node.js and REST APIs.",correct,,Named as required; spelling normalised from 'API' to 'REST APIs'.
+JD023,Backend Developer Intern,model_tag,Python,Python,Y,Y,required,"We need someone who knows Python, Docker, Node.js and REST APIs.",correct,,Named as required.
+JD023,Backend Developer Intern,model_tag,PostgreSQL,PostgreSQL,Y,Y,nice,Bonus if you have used PostgreSQL.,correct,,Named as nice.
+JD023,Backend Developer Intern,model_tag,Communication,,N,N,n/a,,wrong_not_in_vocabulary,P1,"Not one of the 54 skills, so it can never match a student tag."
+JD024,Content Writer Intern,model_tag,WordPress,WordPress,Y,Y,required,"We need someone who knows WordPress, Copy Editing and SEO.",correct,,Named as required.
+JD024,Content Writer Intern,model_tag,Copy Editing,Copy Editing,Y,Y,required,"We need someone who knows WordPress, Copy Editing and SEO.",correct,,Named as required.
+JD024,Content Writer Intern,model_tag,SEO,SEO,Y,Y,required,"We need someone who knows WordPress, Copy Editing and SEO.",correct,,Named as required.
+JD024,Content Writer Intern,missing_skill,,Research,Y,Y,nice,"Research is a plus, not a must.",missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD025,Marketing Intern,model_tag,Email Marketing,Email Marketing,Y,Y,required,"We need someone who knows Canva, Google Analytics and Email Marketing.",correct,,Named as required.
+JD025,Marketing Intern,model_tag,Leadership,,N,N,n/a,,wrong_not_in_vocabulary,P1,"Not one of the 54 skills, so it can never match a student tag."
+JD025,Marketing Intern,model_tag,Google Analytics,Google Analytics,Y,Y,required,"We need someone who knows Canva, Google Analytics and Email Marketing.",correct,,Named as required.
+JD025,Marketing Intern,model_tag,Kubernetes,Kubernetes,Y,Y,n/a,,wrong_unsupported,P2,"Valid skill, but never named in this description."
+JD025,Marketing Intern,model_tag,Canva,Canva,Y,Y,required,"We need someone who knows Canva, Google Analytics and Email Marketing.",correct,,Named as required.
+JD025,Marketing Intern,missing_skill,,Social Media Marketing,Y,Y,nice,"Social Media Marketing is a plus, not a must.",missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD026,UI/UX Design Intern,model_tag,Leadership,,N,N,n/a,,wrong_not_in_vocabulary,P1,"Not one of the 54 skills, so it can never match a student tag."
+JD026,UI/UX Design Intern,model_tag,Design Systems,Design Systems,Y,Y,required,"We need someone who knows Wireframing, Design Systems and Figma.",correct,,Named as required.
+JD026,UI/UX Design Intern,model_tag,Wireframing,Wireframing,Y,Y,required,"We need someone who knows Wireframing, Design Systems and Figma.",correct,,Named as required.
+JD026,UI/UX Design Intern,model_tag,Figma,Figma,Y,Y,required,"We need someone who knows Wireframing, Design Systems and Figma.",correct,,Named as required.
+JD026,UI/UX Design Intern,missing_skill,,Prototyping,Y,Y,nice,"Prototyping is a plus, not a must.",missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD027,Finance Intern,model_tag,Problem Solving,,N,N,n/a,,wrong_not_in_vocabulary,P1,"Not one of the 54 skills, so it can never match a student tag."
+JD027,Finance Intern,model_tag,Tally,Tally,Y,Y,required,"You will use GST, Accounting, Tally and Financial Modelling every day.",correct,,Named as required.
+JD027,Finance Intern,model_tag,Financial Modeling,Financial Modelling,Y,N,required,"You will use GST, Accounting, Tally and Financial Modelling every day.",correct,,Named as required; spelling normalised from 'Financial Modeling' to 'Financial Modelling'.
+JD027,Finance Intern,missing_skill,,GST,Y,Y,required,"You will use GST, Accounting, Tally and Financial Modelling every day.",missed_required,P3,"Named as required, but no tag carries it."
+JD027,Finance Intern,missing_skill,,Accounting,Y,Y,required,"You will use GST, Accounting, Tally and Financial Modelling every day.",missed_required,P3,"Named as required, but no tag carries it."
+JD027,Finance Intern,missing_skill,,Microsoft Excel,Y,Y,nice,Nice to have: Microsoft Excel.,missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD028,Machine Learning Intern,model_tag,Pandas,Pandas,Y,Y,required,"You will use Machine Learning, Pandas and PyTorch every day.",correct,,Named as required.
+JD028,Machine Learning Intern,model_tag,Python,Python,Y,Y,nice,Bonus if you have used Python.,correct,,Named as nice.
+JD028,Machine Learning Intern,model_tag,PyTorch,PyTorch,Y,Y,required,"You will use Machine Learning, Pandas and PyTorch every day.",correct,,Named as required.
+JD028,Machine Learning Intern,missing_skill,,Machine Learning,Y,Y,required,"You will use Machine Learning, Pandas and PyTorch every day.",missed_required,P3,"Named as required, but no tag carries it."
+JD029,Customer Support Intern,model_tag,Microsoft Excel,Microsoft Excel,Y,Y,required,"You must be comfortable with Microsoft Excel, Written English and Zendesk.",correct,,Named as required.
+JD029,Customer Support Intern,model_tag,Written English,Written English,Y,Y,required,"You must be comfortable with Microsoft Excel, Written English and Zendesk.",correct,,Named as required.
+JD029,Customer Support Intern,model_tag,Customer Support,Customer Support,Y,Y,nice,Nice to have: Customer Support.,correct,,Named as nice.
+JD029,Customer Support Intern,missing_skill,,Zendesk,Y,Y,required,"You must be comfortable with Microsoft Excel, Written English and Zendesk.",missed_required,P3,"Named as required, but no tag carries it."
+JD030,HR Intern,model_tag,Excel,Microsoft Excel,Y,N,required,"Required: Microsoft Excel, HR Operations and Recruiting.",correct,,Named as required; spelling normalised from 'Excel' to 'Microsoft Excel'.
+JD030,HR Intern,model_tag,Recruiting,Recruiting,Y,Y,required,"Required: Microsoft Excel, HR Operations and Recruiting.",correct,,Named as required.
+JD030,HR Intern,model_tag,HR Operations,HR Operations,Y,Y,required,"Required: Microsoft Excel, HR Operations and Recruiting.",correct,,Named as required.
+JD030,HR Intern,model_tag,Blockchain,Blockchain,Y,Y,n/a,,wrong_unsupported,P2,"Valid skill, but never named in this description."
+JD030,HR Intern,model_tag,Leadership,,N,N,n/a,,wrong_not_in_vocabulary,P1,"Not one of the 54 skills, so it can never match a student tag."
+JD030,HR Intern,missing_skill,,Interviewing,Y,Y,nice,"Interviewing is a plus, not a must.",missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD031,Data Analyst Intern,model_tag,Data Cleaning,Data Cleaning,Y,Y,required,"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",correct,,Named as required.
+JD031,Data Analyst Intern,model_tag,Python,Python,Y,Y,required,"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",correct,,Named as required.
+JD031,Data Analyst Intern,model_tag,Communication,,N,N,n/a,,wrong_not_in_vocabulary,P1,"Not one of the 54 skills, so it can never match a student tag."
+JD031,Data Analyst Intern,model_tag,Excel,Microsoft Excel,Y,N,required,"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",correct,,Named as required; spelling normalised from 'Excel' to 'Microsoft Excel'.
+JD031,Data Analyst Intern,model_tag,Statistics,Statistics,Y,Y,required,"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day.",correct,,Named as required.
+JD031,Data Analyst Intern,missing_skill,,SQL,Y,Y,nice,"SQL is a plus, not a must.",missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD032,Frontend Developer Intern,model_tag,HTML,HTML,Y,Y,required,"You will use React, HTML, JavaScript and Git every day.",correct,,Named as required.
+JD032,Frontend Developer Intern,model_tag,Git,Git,Y,Y,required,"You will use React, HTML, JavaScript and Git every day.",correct,,Named as required.
+JD032,Frontend Developer Intern,model_tag,React,React,Y,Y,required,"You will use React, HTML, JavaScript and Git every day.",correct,,Named as required.
+JD032,Frontend Developer Intern,model_tag,JavaScript,JavaScript,Y,Y,required,"You will use React, HTML, JavaScript and Git every day.",correct,,Named as required.
+JD032,Frontend Developer Intern,missing_skill,,CSS,Y,Y,nice,Bonus if you have used CSS.,missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD033,Backend Developer Intern,model_tag,Node.js,Node.js,Y,Y,required,"Required: Python, Node.js, PostgreSQL and Git.",correct,,Named as required.
+JD033,Backend Developer Intern,model_tag,Postgres,PostgreSQL,Y,N,required,"Required: Python, Node.js, PostgreSQL and Git.",correct,,Named as required; spelling normalised from 'Postgres' to 'PostgreSQL'.
+JD033,Backend Developer Intern,model_tag,Python,Python,Y,Y,required,"Required: Python, Node.js, PostgreSQL and Git.",correct,,Named as required.
+JD033,Backend Developer Intern,model_tag,Git,Git,Y,Y,required,"Required: Python, Node.js, PostgreSQL and Git.",correct,,Named as required.
+JD033,Backend Developer Intern,missing_skill,,REST APIs,Y,Y,nice,Nice to have: REST APIs.,missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD034,Content Writer Intern,model_tag,WordPress,WordPress,Y,Y,required,"You will use WordPress, Research and Content Writing every day.",correct,,Named as required.
+JD034,Content Writer Intern,model_tag,Content Writing,Content Writing,Y,Y,required,"You will use WordPress, Research and Content Writing every day.",correct,,Named as required.
+JD034,Content Writer Intern,model_tag,Research,Research,Y,Y,required,"You will use WordPress, Research and Content Writing every day.",correct,,Named as required.
+JD034,Content Writer Intern,model_tag,SEO,SEO,Y,Y,nice,Nice to have: SEO.,correct,,Named as nice.
+JD035,Marketing Intern,model_tag,Google Analytics,Google Analytics,Y,Y,required,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",correct,,Named as required.
+JD035,Marketing Intern,model_tag,Canva,Canva,Y,Y,required,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",correct,,Named as required.
+JD035,Marketing Intern,model_tag,Blockchain,Blockchain,Y,Y,n/a,,wrong_unsupported,P2,"Valid skill, but never named in this description."
+JD035,Marketing Intern,model_tag,Email Marketing,Email Marketing,Y,Y,required,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",correct,,Named as required.
+JD035,Marketing Intern,model_tag,Social Media Marketing,Social Media Marketing,Y,Y,nice,Nice to have: Social Media Marketing.,correct,,Named as nice.
+JD035,Marketing Intern,model_tag,Copywriting,Copywriting,Y,Y,required,"You will use Email Marketing, Google Analytics, Copywriting and Canva every day.",correct,,Named as required.
+JD036,UI/UX Design Intern,model_tag,Wireframing,Wireframing,Y,Y,required,"Required: User Research, Figma and Wireframing.",correct,,Named as required.
+JD036,UI/UX Design Intern,model_tag,Figma,Figma,Y,Y,required,"Required: User Research, Figma and Wireframing.",correct,,Named as required.
+JD036,UI/UX Design Intern,model_tag,User Research,User Research,Y,Y,required,"Required: User Research, Figma and Wireframing.",correct,,Named as required.
+JD036,UI/UX Design Intern,missing_skill,,Design Systems,Y,Y,nice,"Design Systems is a plus, not a must.",missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD037,Finance Intern,model_tag,Financial Modelling,Financial Modelling,Y,Y,required,"You will use Financial Modelling, Tally and Accounting every day.",correct,,Named as required.
+JD037,Finance Intern,model_tag,Accounting,Accounting,Y,Y,required,"You will use Financial Modelling, Tally and Accounting every day.",correct,,Named as required.
+JD037,Finance Intern,model_tag,Tally,Tally,Y,Y,required,"You will use Financial Modelling, Tally and Accounting every day.",correct,,Named as required.
+JD037,Finance Intern,missing_skill,,GST,Y,Y,nice,Bonus if you have used GST.,missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD038,Machine Learning Intern,model_tag,SQL,SQL,Y,Y,required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",correct,,Named as required.
+JD038,Machine Learning Intern,model_tag,Python,Python,Y,Y,required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",correct,,Named as required.
+JD038,Machine Learning Intern,model_tag,Machine Learning,Machine Learning,Y,Y,nice,Bonus if you have used Machine Learning.,correct,,Named as nice.
+JD038,Machine Learning Intern,model_tag,Pandas,Pandas,Y,Y,required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",correct,,Named as required.
+JD038,Machine Learning Intern,model_tag,PyTorch,PyTorch,Y,Y,required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",correct,,Named as required.
+JD038,Machine Learning Intern,model_tag,Statistics,Statistics,Y,Y,required,"You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics.",correct,,Named as required.
+JD039,Customer Support Intern,model_tag,Zendesk,Zendesk,Y,Y,nice,"Zendesk is a plus, not a must.",correct,,Named as nice.
+JD039,Customer Support Intern,model_tag,Written English,Written English,Y,Y,required,"You will use Microsoft Excel, Customer Support and Written English every day.",correct,,Named as required.
+JD039,Customer Support Intern,model_tag,Microsoft Excel,Microsoft Excel,Y,Y,required,"You will use Microsoft Excel, Customer Support and Written English every day.",correct,,Named as required.
+JD039,Customer Support Intern,model_tag,Teamwork,,N,N,n/a,,wrong_not_in_vocabulary,P1,"Not one of the 54 skills, so it can never match a student tag."
+JD039,Customer Support Intern,model_tag,Customer Support,Customer Support,Y,Y,required,"You will use Microsoft Excel, Customer Support and Written English every day.",correct,,Named as required.
+JD040,HR Intern,model_tag,Recruiting,Recruiting,Y,Y,required,"Required: Recruiting, Interviewing and Microsoft Excel.",correct,,Named as required.
+JD040,HR Intern,model_tag,Microsoft Excel,Microsoft Excel,Y,Y,required,"Required: Recruiting, Interviewing and Microsoft Excel.",correct,,Named as required.
+JD040,HR Intern,model_tag,Interviewing,Interviewing,Y,Y,required,"Required: Recruiting, Interviewing and Microsoft Excel.",correct,,Named as required.
+JD040,HR Intern,model_tag,Leadership,,N,N,n/a,,wrong_not_in_vocabulary,P1,"Not one of the 54 skills, so it can never match a student tag."
+JD040,HR Intern,model_tag,SAP,SAP,Y,Y,n/a,,wrong_unsupported,P2,"Valid skill, but never named in this description."
+JD040,HR Intern,model_tag,HR Operations,HR Operations,Y,Y,nice,"HR Operations is a plus, not a must.",correct,,Named as nice.
+JD041,Data Analyst Intern,model_tag,Machine Learning,Machine Learning,Y,Y,n/a,,wrong_unsupported,P2,"Valid skill, but never named in this description."
+JD041,Data Analyst Intern,model_tag,Data Cleaning,Data Cleaning,Y,Y,required,"You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",correct,,Named as required.
+JD041,Data Analyst Intern,model_tag,Microsoft Excel,Microsoft Excel,Y,Y,required,"You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",correct,,Named as required.
+JD041,Data Analyst Intern,missing_skill,,Power BI,Y,Y,required,"You must be comfortable with Power BI, Data Cleaning and Microsoft Excel.",missed_required,P3,"Named as required, but no tag carries it."
+JD041,Data Analyst Intern,missing_skill,,SQL,Y,Y,nice,Bonus if you have used SQL.,missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD042,Frontend Developer Intern,model_tag,JavaScript,JavaScript,Y,Y,required,"We need someone who knows JavaScript, React and Git.",correct,,Named as required.
+JD042,Frontend Developer Intern,model_tag,Git,Git,Y,Y,required,"We need someone who knows JavaScript, React and Git.",correct,,Named as required.
+JD042,Frontend Developer Intern,model_tag,React,React,Y,Y,required,"We need someone who knows JavaScript, React and Git.",correct,,Named as required.
+JD042,Frontend Developer Intern,missing_skill,,CSS,Y,Y,nice,"CSS is a plus, not a must.",missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD043,Backend Developer Intern,model_tag,Node,Node.js,Y,N,required,"Required: REST APIs, PostgreSQL and Node.js.",correct,,Named as required; spelling normalised from 'Node' to 'Node.js'.
+JD043,Backend Developer Intern,model_tag,Git,Git,Y,Y,nice,Nice to have: Git.,correct,,Named as nice.
+JD043,Backend Developer Intern,missing_skill,,REST APIs,Y,Y,required,"Required: REST APIs, PostgreSQL and Node.js.",missed_required,P3,"Named as required, but no tag carries it."
+JD043,Backend Developer Intern,missing_skill,,PostgreSQL,Y,Y,required,"Required: REST APIs, PostgreSQL and Node.js.",missed_required,P3,"Named as required, but no tag carries it."
+JD044,Content Writer Intern,model_tag,SAP,SAP,Y,Y,n/a,,wrong_unsupported,P2,"Valid skill, but never named in this description."
+JD044,Content Writer Intern,model_tag,Research,Research,Y,Y,nice,Bonus if you have used Research.,correct,,Named as nice.
+JD044,Content Writer Intern,model_tag,Content Writing,Content Writing,Y,Y,required,"Required: SEO, Content Writing and Copy Editing.",correct,,Named as required.
+JD044,Content Writer Intern,model_tag,SEO,SEO,Y,Y,required,"Required: SEO, Content Writing and Copy Editing.",correct,,Named as required.
+JD044,Content Writer Intern,missing_skill,,Copy Editing,Y,Y,required,"Required: SEO, Content Writing and Copy Editing.",missed_required,P3,"Named as required, but no tag carries it."
+JD045,Marketing Intern,model_tag,Email Marketing,Email Marketing,Y,Y,required,"You will use Copywriting, Email Marketing and Social Media Marketing every day.",correct,,Named as required.
+JD045,Marketing Intern,model_tag,Social Media,Social Media Marketing,Y,N,required,"You will use Copywriting, Email Marketing and Social Media Marketing every day.",correct,,Named as required; spelling normalised from 'Social Media' to 'Social Media Marketing'.
+JD045,Marketing Intern,missing_skill,,Copywriting,Y,Y,required,"You will use Copywriting, Email Marketing and Social Media Marketing every day.",missed_required,P3,"Named as required, but no tag carries it."
+JD045,Marketing Intern,missing_skill,,Canva,Y,Y,nice,Nice to have: Canva.,missed_nice,,"Nice-to-have omitted; recorded, not counted as a defect."
+JD046,UI/UX Design Intern,model_tag,Wireframing,Wireframing,Y,Y,nice,Nice to have: Wireframing.,correct,,Named as nice.
+JD046,UI/UX Design Intern,model_tag,Prototyping,Prototyping,Y,Y,required,"You will use User Research, Design Systems, Figma and Prototyping every day.",correct,,Named as required.
+JD046,UI/UX Design Intern,model_tag,User Research,User Research,Y,Y,required,"You will use User Research, Design Systems, Figma and Prototyping every day.",correct,,Named as required.
+JD046,UI/UX Design Intern,model_tag,Problem Solving,,N,N,n/a,,wrong_not_in_vocabulary,P1,"Not one of the 54 skills, so it can never match a student tag."
+JD046,UI/UX Design Intern,missing_skill,,Design Systems,Y,Y,required,"You will use User Research, Design Systems, Figma and Prototyping every day.",missed_required,P3,"Named as required, but no tag carries it."
+JD046,UI/UX Design Intern,missing_skill,,Figma,Y,Y,required,"You will use User Research, Design Systems, Figma and Prototyping every day.",missed_required,P3,"Named as required, but no tag carries it."
+JD047,Finance Intern,model_tag,Accounting,Accounting,Y,Y,nice,Nice to have: Accounting.,correct,,Named as nice.
+JD047,Finance Intern,model_tag,Excel,Microsoft Excel,Y,N,required,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",correct,,Named as required; spelling normalised from 'Excel' to 'Microsoft Excel'.
+JD047,Finance Intern,model_tag,SAP,SAP,Y,Y,n/a,,wrong_unsupported,P2,"Valid skill, but never named in this description."
+JD047,Finance Intern,model_tag,Tally,Tally,Y,Y,required,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",correct,,Named as required.
+JD047,Finance Intern,model_tag,GST,GST,Y,Y,required,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",correct,,Named as required.
+JD047,Finance Intern,model_tag,Financial Modeling,Financial Modelling,Y,N,required,"You will use Tally, Financial Modelling, GST and Microsoft Excel every day.",correct,,Named as required; spelling normalised from 'Financial Modeling' to 'Financial Modelling'.
+JD048,Machine Learning Intern,model_tag,PyTorch,PyTorch,Y,Y,nice,Bonus if you have used PyTorch.,correct,,Named as nice.
+JD048,Machine Learning Intern,model_tag,SQL,SQL,Y,Y,required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",correct,,Named as required.
+JD048,Machine Learning Intern,model_tag,Statistics,Statistics,Y,Y,required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",correct,,Named as required.
+JD048,Machine Learning Intern,model_tag,Python,Python,Y,Y,required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",correct,,Named as required.
+JD048,Machine Learning Intern,model_tag,Pandas,Pandas,Y,Y,required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",correct,,Named as required.
+JD048,Machine Learning Intern,model_tag,ML,Machine Learning,Y,N,required,"You will use Pandas, Python, Machine Learning, SQL and Statistics every day.",correct,,Named as required; spelling normalised from 'ML' to 'Machine Learning'.
+JD049,Customer Support Intern,model_tag,Written English,Written English,Y,Y,required,"You will use Microsoft Excel, Customer Support and Written English every day.",correct,,Named as required.
+JD049,Customer Support Intern,model_tag,Zendesk,Zendesk,Y,Y,nice,"Zendesk is a plus, not a must.",correct,,Named as nice.
+JD049,Customer Support Intern,missing_skill,,Microsoft Excel,Y,Y,required,"You will use Microsoft Excel, Customer Support and Written English every day.",missed_required,P3,"Named as required, but no tag carries it."
+JD049,Customer Support Intern,missing_skill,,Customer Support,Y,Y,required,"You will use Microsoft Excel, Customer Support and Written English every day.",missed_required,P3,"Named as required, but no tag carries it."
+JD050,HR Intern,model_tag,Interviewing,Interviewing,Y,Y,nice,Nice to have: Interviewing.,correct,,Named as nice.
+JD050,HR Intern,model_tag,Excel,Microsoft Excel,Y,N,required,"Required: HR Operations, Microsoft Excel and Recruiting.",correct,,Named as required; spelling normalised from 'Excel' to 'Microsoft Excel'.
+JD050,HR Intern,model_tag,HR Operations,HR Operations,Y,Y,required,"Required: HR Operations, Microsoft Excel and Recruiting.",correct,,Named as required.
+JD050,HR Intern,model_tag,Recruiting,Recruiting,Y,Y,required,"Required: HR Operations, Microsoft Excel and Recruiting.",correct,,Named as required.
