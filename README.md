@@ -13,7 +13,7 @@ every number is reproducible with [`audit.py`](audit.py).
 | File | What it contains |
 |---|---|
 | [`writeup.pdf`](writeup.pdf) | The one-page write-up: check, numbers, three failure patterns, first fix. |
-| [`labels.xlsx`](labels.xlsx) | Workbook with 7 sheets: `by_jd`, `labels`, `jd_summary`, `summary`, `sensitivity`, `patterns`, `vocabulary`. |
+| [`labels.xlsx`](labels.xlsx) | Workbook with 8 sheets: `by_jd`, `labels`, `jd_summary`, `summary`, `sensitivity`, `patterns`, `vocabulary`, `guide`. |
 | [`labels.csv`](labels.csv) | One row per model tag (200) and per missed skill (55): verdict, rule, evidence quote, reason, pattern. |
 | [`by_jd.csv`](by_jd.csv) | Per description: tags judged right, tags wrong, skills missing (required and nice). |
 | [`jd_summary.csv`](jd_summary.csv) | Per description counts, tag precision, required recall, clean flag. |
@@ -31,6 +31,12 @@ python3 audit.py
 
 Requires `pandas` and `xlsxwriter`. The script prints a 50-row audit, rewrites every output, then reads
 `labels.csv` back and asserts that the summary counts reconcile to the label rows.
+
+## Tool use
+
+`audit.py` and the first draft of the write-up were produced with an AI assistant under my direction.
+The six rules were fixed before scoring, every label row carries the evidence quote it was judged on, and
+`audit.py` re-derives and asserts the headline totals from `labels.csv`.
 
 ## Rules used (fixed before scoring)
 

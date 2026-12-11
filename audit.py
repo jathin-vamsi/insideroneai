@@ -303,6 +303,30 @@ by_jd = jd_summary[["jd_id", "title", "tags_right", "tags_wrong",
 summary_df = pd.DataFrame(summary)
 sens_df = pd.DataFrame(sens_rows)
 patterns_df = pd.DataFrame(pat_rows)
+guide_df = pd.DataFrame([
+    ("Purpose", "Audit of a skill-tagging model on 50 synthetic job descriptions: 200 tags against a 54-skill list."),
+    ("Start with", "Sheet by_jd = per description, tags judged right, wrong, and missing. Sheet summary = headline metrics."),
+    ("R1 vocabulary", "A tag must map 1:1 to one of the 54 skills. Aliases used: Node=Node.js, Excel=Microsoft Excel, "
+                      "JS=JavaScript, Postgres=PostgreSQL, API=REST APIs, ML=Machine Learning, "
+                      "Social Media=Social Media Marketing, Financial Modeling=Financial Modelling."),
+    ("R2 evidence", "Correct = valid vocabulary AND the description names it. Required clauses: who knows, comfortable with, "
+                    "You will use ... every day, Required:. Nice clauses: Bonus if you have used, Nice to have:, is a plus, not a must."),
+    ("R3 wrong", "Wrong = not in the vocabulary (P1), or in the vocabulary but never named in that JD (P2)."),
+    ("R4 missing", "Missing = named as required with no tag (P3). A missing nice-to-have is recorded but is not a defect; "
+                   "a correctly named nice-to-have tag is still correct."),
+    ("R5 boilerplate", "'Good communication matters in this team' appears in all 50 JDs and is never evidence. "
+                       "'Written English' counts only when a clause lists it."),
+    ("R6 level", "The clause that names a skill decides required vs nice. If a skill appears in both, required wins."),
+    ("Verdicts", "correct; wrong_not_in_vocabulary; wrong_unsupported; missed_required; missed_nice."),
+    ("Patterns", "P1 not in controlled vocabulary; P2 in vocabulary but never named; P3 required skill omitted."),
+    ("labels columns", "jd_id, title, item_type (model_tag|missing_skill), model_tag, canonical_skill, in_vocabulary, "
+                       "exact_list_spelling, level (required|nice|n/a), evidence_quote, verdict, pattern, reason."),
+    ("by_jd columns", "jd_id, title, tags_right, tags_wrong, skills_missing_required, skills_missing_nice."),
+    ("summary columns", "metric, value, numerator, denominator, rule. Every headline number is traceable to labels.csv."),
+    ("sensitivity", "Four policies: normalised or exact string x nice-to-have included or required only."),
+    ("Reproduce", "Run 'python3 audit.py' in this folder. It rewrites every output and asserts that summary reconciles to labels.csv."),
+])
+guide_df.columns = ["item", "detail"]
 vocab_df = pd.DataFrame({"skill": SKILLS, "alias_in_data": [""] * len(SKILLS)})
 for a, c in ALIASES.items():
     vocab_df.loc[vocab_df["skill"] == c, "alias_in_data"] = a
@@ -322,10 +346,12 @@ with pd.ExcelWriter(HERE / "labels.xlsx", engine="xlsxwriter") as xl:
     sens_df.to_excel(xl, sheet_name="sensitivity", index=False)
     patterns_df.to_excel(xl, sheet_name="patterns", index=False)
     vocab_df.to_excel(xl, sheet_name="vocabulary", index=False)
+    guide_df.to_excel(xl, sheet_name="guide", index=False)
     for name, frame in [("by_jd", by_jd), ("labels", labels),
                         ("jd_summary", jd_summary),
                         ("summary", summary_df), ("sensitivity", sens_df),
-                        ("patterns", patterns_df), ("vocabulary", vocab_df)]:
+                        ("patterns", patterns_df), ("vocabulary", vocab_df),
+                        ("guide", guide_df)]:
         ws = xl.sheets[name]
         ws.freeze_panes(1, 0)
         ws.autofilter(0, 0, len(frame), len(frame.columns) - 1)

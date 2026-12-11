@@ -69,11 +69,11 @@ per-JD usability diverge: 86% of tags are right, but only 28% of descriptions ar
 <table>
   <tr><th>Pattern</th><th>Count</th><th>Examples (jd_id: tag)</th></tr>
   <tr><td><b>P1 &mdash; not in the controlled vocabulary</b></td><td class="c">16 tags<br>16 JDs</td>
-      <td>JD003 Leadership, JD023 Communication, JD040 Leadership, JD008 Time Management</td></tr>
+      <td>JD003 Leadership, JD023 Communication, JD008 Time Management</td></tr>
   <tr><td><b>P2 &mdash; in vocabulary, never named</b></td><td class="c">12 tags<br>12 JDs</td>
-      <td>JD004 SAP, JD007 Kubernetes, JD018 Blockchain, JD041 Machine Learning</td></tr>
+      <td>JD004 SAP, JD007 Kubernetes, JD018 Blockchain</td></tr>
   <tr><td><b>P3 &mdash; required skill omitted</b></td><td class="c">25 mentions<br>20 JDs</td>
-      <td>JD002 React, JD043 PostgreSQL + REST APIs, JD046 Design Systems + Figma, JD027 Accounting + GST</td></tr>
+      <td>JD002 React, JD043 PostgreSQL + REST APIs, JD046 Design Systems + Figma</td></tr>
 </table>
 <p><b>P1 &mdash; un-matchable soft skills.</b> Leadership (7), Teamwork (3), Problem Solving (3), Communication (2), Time Management (1).
 None is in the 54 skills, so no student can hold the tag; the shared &ldquo;good communication&rdquo; boilerplate is the visible source, and JD003 pays
@@ -88,15 +88,15 @@ spellings are also a mechanical defect: semantically right, but they break exact
 <b>Gate every tag on vocabulary plus a supporting quote.</b> Normalise to the 54 skills, then keep a tag only if its canonical name appears
 in a requirement or nice-to-have clause of that JD; otherwise drop it.
 </div>
-<p>First because it is deterministic, needs no retraining or new labels, and removes <b>28 of 28</b> false positives in sample: P1 fails the
-vocabulary test, P2 the evidence test. Expected effect: precision 86.0% &rarr; 100%, required recall unchanged 85.9%, F1 0.86 &rarr; 0.92.
-Four checks: (1) re-run the 50 and confirm no correct tag is dropped; (2) hand-review all 28 drops plus 20 retained tags; (3) hold out 20
-JDs, label before/after, compare precision and recall; (4) monitor the weekly drop rate. Cost: a lexical gate suppresses implied skills
-(&ldquo;build APIs&rdquo; without &ldquo;REST APIs&rdquo;) and the alias list needs upkeep; it also does nothing for P3. The second fix is therefore one
-extraction per requirement-clause item, connectors included, then re-measure recall. <b>Limits:</b> synthetic template, 50 rows, one
-annotator &mdash; directional, not statistically stable.</p>
+<p>First because it is deterministic, needs no retraining or new labels, and on these 50 it drops all <b>28</b> wrong tags and no correct
+one: precision 86.0% &rarr; 100%, required recall unchanged 85.9%, F1 0.86 &rarr; 0.92. That check is in-sample and close to definitional,
+so the real test is held out: (1) re-run a fresh 50 and confirm no correct tag is dropped; (2) hand-review every drop plus 20 retained tags;
+(3) hold out 20 JDs, label before/after, compare precision and recall; (4) monitor the weekly drop rate. Cost: a lexical gate suppresses
+implied skills (&ldquo;build APIs&rdquo; without &ldquo;REST APIs&rdquo;) and the alias list needs upkeep; it also does nothing for P3. The second fix is
+therefore one extraction per requirement-clause item, connectors included, then re-measure recall. <b>Limits:</b> synthetic template,
+50 rows, one annotator &mdash; directional, not statistically stable.</p>
 
-<p class="foot">Files: <span class="tag">labels.xlsx</span> (by_jd, labels, jd_summary, summary, sensitivity, patterns, vocabulary) &middot;
+<p class="foot">Files: <span class="tag">labels.xlsx</span> (by_jd, labels, jd_summary, summary, sensitivity, patterns, vocabulary, guide) &middot;
 <span class="tag">labels.csv</span>, <span class="tag">jd_summary.csv</span>, <span class="tag">summary.csv</span>,
 <span class="tag">sensitivity.csv</span>, <span class="tag">patterns.csv</span> &middot; <span class="tag">audit.py</span> regenerates every
 number from the two supplied CSVs and asserts that the summary reconciles to the label rows.</p>
